@@ -2,12 +2,12 @@
   "name": "IntelliHVAC — Smart HVAC Analytics",
   "short_name": "IntelliHVAC",
   "description": "Smart HVAC Data Quality, Energy Prediction and Visualization System",
-  "start_url": "/",
+  "start_url": "/IntelliHVAC/",
   "display": "standalone",
   "orientation": "landscape-primary",
   "background_color": "#0a0f1a",
   "theme_color": "#06b6d4",
   "icons": [
-    { "src": "/intellihvac-logo.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+    { "src": "/IntelliHVAC/intellihvac-logo.png", "sizes": "any", "type": "image/png", "purpose": "any" }
   ]
 }
